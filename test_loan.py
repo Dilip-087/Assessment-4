@@ -1,6 +1,6 @@
 # tests/test_loan.py
 import pytest
-from src.loan_processing import LoanProcessingSystem
+from loan_processing import LoanProcessingSystem
 
 def test_loan_processing_qa():
     sys = LoanProcessingSystem()
